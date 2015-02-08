@@ -39,6 +39,6 @@ Install composer, go to the root of the project:
 
     composer install
 
-To run the tests, go to the root of the project;
+To run the tests, go to the root of the project and run:
 
     phpunit tests/

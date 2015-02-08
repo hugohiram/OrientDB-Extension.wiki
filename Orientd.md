@@ -1,0 +1,16 @@
+### Create object ###
+```php
+Orientdb ( string host [, int port = 2424 [, string serialization = "csv" ]] ) : Object
+```
+#### Parameters
+Parameter  | Data type  | Description  | Mandatory  | Default
+---------- | ---------- | ------------ | ---------- | ----------
+**_host_** | string | IP or Host of the OrientDB Server | yes |
+**_port_** | int | Port used on the OrientDB Server | yes |
+**_serialization_** | string | Serialization used: csv-binary, only csv supported at the moment | no | 'csv'
+
+#### Example
+```php
+$orient = new Orientdb\Orientdb('localhost', 2424);
+```
+---

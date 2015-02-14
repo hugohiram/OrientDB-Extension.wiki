@@ -17,7 +17,7 @@ create property external.name string;
 
 ### basic class
 
-```
+```sql
 create class basic;
 create property basic.date datetime;
 create property basic.external link external;

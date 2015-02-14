@@ -13,4 +13,3 @@ Parameter  | Type  | Description  | Mandatory | Default
 ```php
 $orient = new Orientdb\Orientdb('localhost', 2424);
 ```
----

@@ -3,7 +3,7 @@
     * [Schemas](SQL-Schema)
     * [Data](SQL-Data)
     * [All](SQL-Schema-and-data)
-* Orientdb
+* [Orientdb](Orientdb-class)
     * Server (Connect operations)
         * [Connect](Orientdb-Connect)
         * [Shutdown](Orientdb-Shutdown)

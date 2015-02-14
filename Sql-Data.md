@@ -1,5 +1,3 @@
-# SQL Data
-
 Data to polulate the testing database
 
 ### Privileges

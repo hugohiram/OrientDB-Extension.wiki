@@ -1,5 +1,3 @@
-Index
-=========
 
 * Test data
     * [Schemas](SQL-Schema)

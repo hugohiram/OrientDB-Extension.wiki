@@ -46,7 +46,7 @@ create property external.name string;
 
 ```sql
 create class simple;
-create property name.data string;
+create property simple.data string;
 ```
 
 ### basic class

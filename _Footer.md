@@ -1,2 +1,2 @@
 [Table of Content](Index)
-[Home](/)
+[Home](wiki)

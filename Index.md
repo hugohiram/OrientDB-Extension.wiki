@@ -1,8 +1,9 @@
 Index
 =========
 
-* SQL
-    * [Test data](SQL)
+* Test data
+    * [Schemas](Sql-Schemas)
+    * [Data](Sql-Data)
 * Orientdb
     * Server (Connect operations)
         * [Connect](Orientdb-Connect)

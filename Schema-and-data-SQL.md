@@ -1,5 +1,3 @@
-# Schema and data
-
 Just copy-paste it to OrientDB console
 
 ### create database

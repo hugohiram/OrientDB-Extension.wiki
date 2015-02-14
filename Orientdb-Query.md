@@ -9,7 +9,7 @@ Parameter  | Type  | Description   |  Mandatory  | Default
 ---------- | ---------- | ------------ | :----------: | :----------:
 **_query_** | string | Query to execute | yes |
 **_limit_** | int | Limit of results in the query | no | _-1_ (no limit)
-**_fetchplan_** | string | Fetchplan | no | _*:0_ (none)
+**_fetchplan_** | string | Fetchplan | no | _*:0_
 
 #### Example
 ```php

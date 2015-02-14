@@ -18,15 +18,15 @@ insert into privilege (name, action, entity) values ("delete role", "delete", "r
 ### Roles
 
 ```sql
-insert into role (name, privileges, isadmin) values ("admin", [#14:0, #14:1, #14:2, #14:3, #14:4, #14:5, #14:6, #14:7], true);
-insert into role (name, privileges, isadmin) values ("operator", [#14:0, #14:4], false);
+insert into role (name, privileges, isadmin) values ("admin", [#9:0, #9:1, #9:2, #9:3, #9:4, #9:5, #9:6, #9:7], true);
+insert into role (name, privileges, isadmin) values ("operator", [#9:0, #9:4], false);
 ```
 
 ### Users
 
 ```sql
-insert into user (firstname, lastname, role) values ("Frank", "Sinatra", #15:0);
-insert into user (firstname, lastname, role) values ("Elvis", "Presley", #15:1);
+insert into user (firstname, lastname, role) values ("Frank", "Sinatra", #10:0);
+insert into user (firstname, lastname, role) values ("Elvis", "Presley", #10:1);
 ```
 
 ### Externals
@@ -41,6 +41,6 @@ insert into external (name) values ("external 4");
 ### Basic
 
 ```sql
-insert into basic (keyname, active, dificulty, quantity, year, price, date, external, extlist, language, name) values ("test1", true, 3, 64, 2012, 5.5, "2012-01-29", #9:0, [#9:0], {"en":"Hello", "es":"Hola"}, { "@type" : "d", "@class" : "name", "name" : "saludar"});
-insert into basic (keyname, active, dificulty, quantity, year, price, date, external, extlist, language, name) values ("test2", false, 5, 100, 2013, 0.99, "2013-06-15", #9:1, [#9:0, #9:1], {"en":"bye", "es":"adiós"}, { "@type" : "d", "@class" : "name", "name" : "despedirse"});
+insert into basic (keyname, active, dificulty, quantity, year, price, date, external, extlist, language, name) values ("test1", true, 3, 64, 2012, 5.5, "2012-01-29", #12:0, [#12:0], {"en":"Hello", "es":"Hola"}, { "@type" : "d", "@class" : "simple", "data" : "saludar"});
+insert into basic (keyname, active, dificulty, quantity, year, price, date, external, extlist, language, name) values ("test2", false, 5, 100, 2013, 0.99, "2013-06-15", #12:1, [#12:0, #12:1], {"en":"bye", "es":"adiós"}, { "@type" : "d", "@class" : "simple", "data" : "despedirse"});
 ```

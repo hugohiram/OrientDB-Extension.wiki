@@ -16,4 +16,3 @@ Parameter  | Type  | Description   | Mandatory  | Default
 $orient = new Orientdb\Orientdb('localhost', 2424);
 $orient->Connect('admin', 'admin');
 ```
----

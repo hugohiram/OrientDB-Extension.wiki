@@ -10,12 +10,14 @@ create database remote:localhost/test admin admin plocal document;
 
 ### external class
 
-`create class external;
-create property external.name string;`
+``
+create class external;
+create property external.name string;
+``
 
 ### basic class
 
-``
+```
 create class basic;
 create property basic.date datetime;
 create property basic.external link external;
@@ -28,4 +30,4 @@ create property basic.keyname string;
 create property basic.language embeddedmap string;
 create property basic.dificulty byte;
 create property basic.extlist linkset external;
-``
+```

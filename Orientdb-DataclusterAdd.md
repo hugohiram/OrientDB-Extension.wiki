@@ -8,7 +8,7 @@ DataclusterAdd(string name, int id) : int
 Parameter  | Type  | Description   |  Mandatory  | Default
 ---------- | ---------- | ------------ | :----------: | :----------:
 **_name_** | string | Name of the new cluster | yes
-**_id_** | string | ID of the cluster | yes
+**_id_** | int | ID of the cluster | yes
 
 
 #### Example

@@ -4,16 +4,16 @@ Schemas for testing the operations
 
 ### create database
 
-``
+```sql
 create database remote:localhost/test admin admin plocal document;
-``
+```
 
 ### external class
 
-``
+```sql
 create class external;
 create property external.name string;
-``
+```
 
 ### basic class
 

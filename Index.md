@@ -4,6 +4,7 @@
     * [Data](SQL-Data)
     * [All](SQL-Schema-and-data)
 * [Orientdb](Orientdb-class)
+    * [setProtocolVersion](Protocol-Version)
     * Server (Connect operations)
         * [Connect](Orientdb-Connect)
         * [Shutdown](Orientdb-Shutdown)

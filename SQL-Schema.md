@@ -1,5 +1,3 @@
-# Schemas
-
 Schemas for testing the operations
 
 ### create database

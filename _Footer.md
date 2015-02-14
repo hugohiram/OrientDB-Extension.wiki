@@ -1,2 +1,3 @@
 [Table of Content](Index)
-[Home](wiki)
+
+[Home](/hugohiram/OrientDB-Extension/wiki)

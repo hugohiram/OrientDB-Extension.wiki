@@ -44,7 +44,7 @@ Index
         * REQUEST_REPLICATION
         * REQUEST_CLUSTER
         * REQUEST_DB_TRANSFER
-        * [RecordLDBFreezead](Orientdb-DBFreeze)
+        * [DBFreeze](Orientdb-DBFreeze)
         * [DBRelease](Orientdb-DBRelease)
         * REQUEST_DATACLUSTER_FREEZE
         * REQUEST_DATACLUSTER_RELEASE

@@ -1,2 +1,2 @@
-[Table of COntent](Index)
-[Home]()
+[Table of Content](Index)
+[Home](/)

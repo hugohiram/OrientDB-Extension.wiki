@@ -3,7 +3,7 @@
 Flushes all cached content to the disk storage and allows to perform only read commands. 
 Database will be "frozen" till release database command will not been executed.
 ```php
-DBFreeze( string dbName [, string storageType = "plocal" ] ) : long
+DBFreeze( string dbName [, string storageType = "plocal" ] ) : boolean
 ```
 #### Parameters
 Parameter  | Type  | Description   |  Mandatory  | Default

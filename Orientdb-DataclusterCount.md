@@ -8,7 +8,7 @@ DataclusterCount( array clusters [, boolean tombstone = false ] ) : long
 Parameter  | Type  | Description   |  Mandatory  | Default
 ---------- | ---------- | ------------ | :----------: | :----------:
 **_clusters_** | array | Array with the numbers of the clusters | yes
-**_tombstone_** | boolean | whether deleted records should be taken in account, autosharded storage only | no | false
+**_tombstone_** | boolean | whether deleted records should be taken in account, auto-sharded storage only | no | false
 
 
 #### Example

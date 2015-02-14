@@ -4,9 +4,9 @@ Schemas for testing the operations
 
 ### create database
 
-`
+``
 create database remote:localhost/test admin admin plocal document;
-`
+``
 
 ### external class
 

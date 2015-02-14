@@ -8,7 +8,7 @@ DBCreate(string dbName [, string dbType = "document" [, string storageType = "pl
 Parameter  | Type  | Description   |  Mandatory  | Default
 ---------- | ---------- | ------------ | ---------- | ----------
 **_dbName_** | string | Name of the database | yes |
-**_dbType_** | string | Type of the database: document-graph, _document_ by default, only document is supported at the moment | no | 'document'
+**_dbType_** | string | Type of the database: **document** or **graph**, only document is supported at the moment | no | _document_
 **_storageType_** | string | Storage type: plocal or memory, _plocal_ by default | no | 'plocal'
 
 #### Example

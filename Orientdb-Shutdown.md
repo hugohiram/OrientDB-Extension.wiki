@@ -6,7 +6,7 @@ Shutdown(string username, string password) : void
 ```
 #### Parameters
 Parameter  | Type  | Description   |  Mandatory  | Default
----------- | ---------- | ------------ | ---------- | ----------
+---------- | ---------- | ------------ | :----------: | :----------:
 **_username_** | string | Username for the OrientDB Server | yes |
 **_password_** | string | Password for the OrientDB Server | yes |
 

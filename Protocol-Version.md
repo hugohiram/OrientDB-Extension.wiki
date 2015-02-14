@@ -1,4 +1,3 @@
-### Set protocol version ###
 To set a different protocol than the default, use the method "setProtocol" after the initialization
 
 ```php

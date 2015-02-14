@@ -3,7 +3,7 @@
 Orientdb ( string host [, int port = 2424 [, string serialization = "csv" ]] ) : Object
 ```
 #### Parameters
-Parameter  | Type  | Description  | Mandatory  | Default
+Parameter  | Type  | Description  | Mand | Default
 ---------- | ---------- | ------------ | :----------: | ----------
 **_host_** | string | IP or Host of the OrientDB Server | yes |
 **_port_** | int | Port used on the OrientDB Server | yes |

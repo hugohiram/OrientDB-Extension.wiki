@@ -6,12 +6,12 @@ DBOpen(string dbName, string dbType, string dbUser, string dbPass [, boolean sta
 ```
 #### Parameters
 Parameter  | Type  | Description   |  Mandatory  | Default
----------- | ---------- | ------------ | ---------- | ----------
+---------- | ---------- | ------------ | :----------: | :----------:
 **_dbName_** | string | Name of the database | yes |
 **_dbType_** | string | Type of the database: document-graph, only document is supported at the moment | yes |
 **_dbUser_** | string | for the database | yes |
 **_dbPass_** | string | Password for the database | yes |
-**_stateless_** | coolean | Type of session, true for stateless, false or empty for stateful | no | false
+**_stateless_** | coolean | Type of session, true for stateless, false or empty for stateful | no | _false_
 
 #### Example
 ```php

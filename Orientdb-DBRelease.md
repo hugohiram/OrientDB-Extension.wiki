@@ -2,7 +2,7 @@
 ##### (REQUEST_DB_RELEASE) #####
 Switches database from "frozen" state to normal mode.
 ```php
-DataclusterCount( string dbName [, string storageType = "plocal" ] ) : long
+DataclusterCount( string dbName [, string storageType = "plocal" ] ) : boolean
 ```
 #### Parameters
 Parameter  | Type  | Description   |  Mandatory  | Default

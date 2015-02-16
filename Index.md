@@ -38,7 +38,7 @@
         * REQUEST_POSITIONS_FLOOR
         * REQUEST_POSITIONS_CEILING
         * REQUEST_TX_COMMIT
-        * REQUEST_DB_RELOAD
+        * [DBReload](Orientdb-DBReload)
         * REQUEST_PUSH_RECORD
         * REQUEST_PUSH_DISTRIB_CONFIG
         * REQUEST_DB_COPY

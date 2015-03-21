@@ -23,13 +23,13 @@
         * [DataclusterAdd](Orientdb-DataclusterAdd)
         * [DataclusterDrop](Orientdb-DataclusterDrop)
         * [DataclusterCount](Orientdb-DataclusterCount)
+        * [DataclusterRange](Orientdb-DataclusterRange)
         * [RecordLoad](Orientdb-RecordLoad)
         * [RecordCreate](Orientdb-RecordCreate)
         * [RecordUpdate](Orientdb-RecordUpdate)
         * [RecordDelete](Orientdb-RecordDelete)
         * [Query](Orientdb-Query) - OSQLSynchQuery
         * [Command](Orientdb-Command) - OCommandSQL
-        * REQUEST_DATACLUSTER_DATARANGE
         * REQUEST_DATACLUSTER_COPY
         * REQUEST_DATACLUSTER_LH_CLUSTER_IS_USED
         * REQUEST_RECORD_METADATA

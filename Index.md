@@ -24,6 +24,8 @@
         * [DataclusterDrop](Orientdb-DataclusterDrop)
         * [DataclusterCount](Orientdb-DataclusterCount)
         * [RecordLoad](Orientdb-RecordLoad)
+        * [RecordCreate](Orientdb-RecordCreate)
+        * REQUEST_RECORD_UPDATE
         * [RecordDelete](Orientdb-RecordDelete)
         * [Query](Orientdb-Query) - OSQLSynchQuery
         * [Command](Orientdb-Command) - OCommandSQL
@@ -31,8 +33,6 @@
         * REQUEST_DATACLUSTER_COPY
         * REQUEST_DATACLUSTER_LH_CLUSTER_IS_USED
         * REQUEST_RECORD_METADATA
-        * REQUEST_RECORD_CREATE
-        * REQUEST_RECORD_UPDATE
         * REQUEST_RECORD_COPY
         * REQUEST_RECORD_CLEAN_OUT
         * REQUEST_POSITIONS_FLOOR

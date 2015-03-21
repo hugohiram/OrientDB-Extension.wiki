@@ -46,21 +46,21 @@ var_dump($data);
 $orient = new Orientdb\Orientdb('localhost', 2424);
 $orient->DBOpen('test', 'document', 'admin', 'admin');
 
-$record = new stdClass();
-$record->keyname	= 'test' . rand(100,1000);
-$record->active		= true;
-$record->dificulty	= 3;
-$record->quantity	= 64;
-$record->year		= 2015;
-$record->price		= 6.99;
-$record->date		= "2015-03-21";
-$record->date2		= new DateTime('now');
-$record->external	= "#12:0";
-$record->extlist	= ["#12:0","#12:1"];
-$record->language	= ['en' => 'Hello', 'es' => 'Hola'];
-$record->name		= ['@type'  => 'd', '@class' => 'simple', 'data'   => 'saludar'];
+$content = new stdClass();
+$content->keyname	= 'test' . rand(100,1000);
+$content->active	= true;
+$content->dificulty	= 3;
+$content->quantity	= 64;
+$content->year		= 2015;
+$content->price		= 6.99;
+$content->date		= "2015-03-21";
+$content->date2		= new DateTime('now');
+$content->external	= "#12:0";
+$content->extlist	= ["#12:0","#12:1"];
+$content->language	= ['en' => 'Hello', 'es' => 'Hola'];
+$content->name		= ['@type'  => 'd', '@class' => 'simple', 'data'   => 'saludar'];
 
-$newRecord = $orient->RecordCreate(14, $record);
+$newRecord = $orient->RecordCreate(14, $content);
 
 // load the record to verify
 $record = $orient->recordLoad($newRecord->cluster, $newRecord->position);

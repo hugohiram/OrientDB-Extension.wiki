@@ -47,7 +47,7 @@ $orient = new Orientdb\Orientdb('localhost', 2424);
 $orient->DBOpen('test', 'document', 'admin', 'admin');
 
 $content = new stdClass();
-$content->keyname	= 'test' . rand(100,1000);
+$content->keyname	= 'test2';
 $content->active	= true;
 $content->dificulty	= 3;
 $content->quantity	= 64;

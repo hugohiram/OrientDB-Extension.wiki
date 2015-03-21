@@ -25,7 +25,7 @@
         * [DataclusterCount](Orientdb-DataclusterCount)
         * [RecordLoad](Orientdb-RecordLoad)
         * [RecordCreate](Orientdb-RecordCreate)
-        * REQUEST_RECORD_UPDATE
+        * [RecordUpdate](Orientdb-RecordUpdate)
         * [RecordDelete](Orientdb-RecordDelete)
         * [Query](Orientdb-Query) - OSQLSynchQuery
         * [Command](Orientdb-Command) - OCommandSQL

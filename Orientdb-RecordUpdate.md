@@ -10,10 +10,10 @@ Parameter  | Type  | Description   |  Mandatory  | Default
 **_cluster_** | int | ID of the cluster | yes
 **_position_** | int | Position of the record | yes
 **_record_** | array | associative array with the properties of the record to update | yes
-**_version_** | int | Version of the record, or policy: -1 = version increment, no version control, -2 = no version control nor increment | no | -1
-**_update_** | boolean | Type of update: true = content has changed, false = relations have changed | no | true
-**_type_** | string | Type of data: b = raw, f = flat, d = document | no | "d"
-**_mode_** | boolean | Sync mode: false = synchronous (default), true = asynchronous | no | true
+**_version_** | int | Version of the record, or policy: -1 = version increment, no version control, -2 = no version control nor increment | no | _-1_
+**_update_** | boolean | Type of update: true = content has changed, false = relations have changed | no | _true_
+**_type_** | string | Type of data: b = raw, f = flat, d = document | no | _"d"_
+**_mode_** | boolean | Sync mode: false = synchronous (default), true = asynchronous | no | _true_
 
 #### Example
 ```php

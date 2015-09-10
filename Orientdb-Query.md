@@ -1,6 +1,6 @@
 ### Query ###
 ##### (REQUEST_COMMAND - OSQLSynchQuery) #####
-Executes a _command_ operation of type _OSQLSynchQuery_ (**_select_**)
+Executes a _command_ operation of type _OSQLSynchQuery_ (**_select_**). If a fetchplan is used, it is necessary to set the autodecode to _true_ (or leave it empty).
 ```php
 query(string query [, int limit = -1 [, string fetchplan = "*:0" [, boolean autoDecode = true ]]] ) : array
 ```
@@ -28,15 +28,15 @@ if (!empty($records)) {
 ##### Set autodecode to false
 ```php
 $orient = new Orientdb\Orientdb('localhost', 2424);
-$orient->DBOpen('test', 'document', 'admin', 'admin');
+$orient->DBOpen('test', 'document', 'admin', 'admin', '*:0', false);
 $records = $orient->query('select from basic');
 if (!empty($records)) {
 	foreach ($records as $record) {
 		$data = $record->data;
 		var_dump($data);
-        	// the content is not parsed until one of the properties is called:
-        	$data->name;
-        	var_dump($data);
+		// the content is not parsed until one of the properties is called:
+		$data->name;
+		var_dump($data);
 	}
 }
 ```

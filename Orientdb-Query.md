@@ -1,6 +1,9 @@
 ### Query ###
 ##### (REQUEST_COMMAND - OSQLSynchQuery) #####
-Executes a _command_ operation of type _OSQLSynchQuery_ (**_select_**). If a fetchplan is used, it is necessary to set the autodecode to _true_ (or leave it empty).
+Executes a _command_ operation of type _OSQLSynchQuery_ (**_select_**). 
+
+If a fetchplan is used, it is necessary to set the autodecode to _true_ (or leave it empty). Setting the autocode parameter to false will return the records faster, because it won't decode any of the records, they will get decode individually when a property is accessed.
+
 ```php
 query(string query [, int limit = -1 [, string fetchplan = "*:0" [, boolean autoDecode = true ]]] ) : array
 ```

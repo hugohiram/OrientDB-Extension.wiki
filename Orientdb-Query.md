@@ -2,7 +2,7 @@
 ##### (REQUEST_COMMAND - OSQLSynchQuery) #####
 Executes a _command_ operation of type _OSQLSynchQuery_ (**_select_**)
 ```php
-query(string query [, int limit = -1, [, string fetchplan = "*:0" ]] ) : array
+query(string query [, int limit = -1 [, string fetchplan = "*:0" ]] ) : array
 ```
 #### Parameters
 Parameter  | Type  | Description   |  Mandatory  | Default
